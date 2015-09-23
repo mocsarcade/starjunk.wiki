@@ -1,1 +1,1 @@
-Welcome to the Starjunk Wiki.
+Welcome to the Project Starjunk Wiki.
