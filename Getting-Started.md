@@ -1,6 +1,6 @@
-Just getting started on the project? We'll get you up and running in no time! This guide will walk you through the steps of setting up your development environment, preparing your repository of code, and making your very first change to the project!
+Just getting started? We'll get you up and running in no time! This guide will walk you through the steps of setting up your development environment, preparing your repository of code, and making your very first change to the project!
 
-## What you'll Need ##
+## What you'll need ##
 
 #### Your computer ####
 
@@ -14,7 +14,7 @@ We host all our code in repositories here on Github, so you'll need an account t
 
 Like, maybe an hour?
 
-## Steps ##
+## What to do ##
 
 1. [[Getting Started 1]]
 2. [[Getting Started 2]]
