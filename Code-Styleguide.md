@@ -21,7 +21,7 @@ Use egyptian brackets.
         }
     }
 
-Use four spaces, not tabs.
+Use four spaces, not tabs or two spaces.
 
     // good
     function example() {
