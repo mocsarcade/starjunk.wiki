@@ -1,42 +1,65 @@
+#### Indentation ####
+
+All code should be indented 4 spaces. No tabs!
+
+#### Line Length ####
+
+Each line of code should be shorter than 80 characters.
+
+#### Curly Braces ####
+
 Use egyptian brackets.
 
     // good
     function example() {
-        for(var i = 1; i <= 100; i++) {
-            if(i % 3 == 0) {
-                console.log(i)
-            }
-        }
-    }
     
     // bad
     function example()
     {
-        for(var i = 1; i <= 100; i++)
-        {
-            if(i % 3 == 0)
-            {
-                console.log(i)
-            }
-        }
-    }
 
-Use four spaces, not tabs or two spaces.
+#### Semicolons ####
+
+Don't end your code with semicolons.
+
+Except for maybe for loops or switch cases.
+
+#### Whitespace ####
+
+Put space around your code.
 
     // good
-    function example() {
-        for(var i = 1; i <= 100; i++) {
-            if(i % 3 == 0) {
-                console.log(i)
-            }
-        }
-    }
+    array = [1, 2, 3, 4, 5]
+    equation = 1 + 2 + 3 + 4 + 5
+    subroutine = function() { ... }
     
     // bad
-    function example() {
-      for(var i = 1; i <= 100; i++) {
-        if(i % 3 == 0) {
-          console.log(i)
-        }
-      }
-    }
+    array=[1,2,3,4,5]
+    equation=1+2+3+4+5
+    subroutine=function(){...}
+
+#### Naming ####
+
+Most variable name should be camel-cased.
+
+    // good
+    var someThing = new Thing()
+    var anotherThing = new Thing()
+    
+    // bad
+    var some_thing = new thing()
+    var another_thing = new thing()
+
+Most variable names should be descriptive.
+
+    // good
+    var index = 0
+
+    // bad
+    var i = 0
+
+Most constant names should be all uppercase.
+
+    const WIDTH = 256
+    const HEIGHT = 144
+
+Most file names should match the name of what is being exported.
