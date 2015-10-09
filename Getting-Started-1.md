@@ -1,12 +1,25 @@
-The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues, be sure to reach out to me at ehgoodenough@gmail.com.
+The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues at all, be sure to reach out to me at ehgoodenough@gmail.com.
 
-## Installing ##
+## Installing Tools ##
 
-Begin by installing NodeJS on your computer. Node is an interpreter for javascript, so instead of running your javascript in the browser, you can also run in natively in a terminal! https://nodejs.org
+#### NodeJS ####
 
-Make sure you've also installed NPM. That's important.
+Node is a native javascript interpreter, so you write javascript for not only the browser but also the terminal. You can install it from the binaries provided at [www.nodejs.org](http://nodejs.org). You can also install it via homebrew or aptitude, but be warned this will install it as ``nodejs`` and not ``node``.
+
+To test that you've installed everything correctly, try to access it from the terminal.
+
+    $ node --version
+    $ npm --version
+
+If they print out their versions, then you've successfully installed them. But if you get any errors, your ``node`` or ``npm`` might not be in your ``PATH``.
+
+#### Git ####
 
 You'll also need Git, which handles saving and sharing your code. It integrates with Github, so you can push you code here. https://git-scm.com
+
+#### Chrome ####
+
+#### Atom? ####
 
 And if you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I was always a big fan of Notepad++ on Windows. But nowadays, I recommend Atom, which works on all systems. But again, you can use whatever you're most comfortable with.
 
