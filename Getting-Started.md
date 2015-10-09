@@ -1,14 +1,14 @@
-Just getting started? We'll get you up and running in no time! This guide will walk you through the steps of setting up your development environment, preparing your repository of code, and making your very first change to the project!
+Just getting started? We'll get you started in no time at all! This guide will walk you through the steps of setting up your development environment, preparing your repository of code, and making your very first change to the project!
 
 ## What you'll need ##
 
 #### Your computer ####
 
-You can use any computer for this project; you can work from any machine that supports NodeJS, which includes most of your operating systems, such as Windows and Mac OSX and Linux.
+You can use just about any computer for this project. It only has to support NodeJS.
 
 #### A Github account ####
 
-We host all our code in repositories here on Github, so you'll need an account to join in the fun. You can sign up for Github for free. And actually, since you're students, you can jump in on some of the free services they provide to you here on Github. https://education.github.com/pack
+We host all our code in repositories here on Github, so you'll need an account if you want to contribute your own code. [You can signup for a free account on Github](https://github.com/join), and if you're a student, [you can also upgrade to an academic account!](https://education.github.com/pack)
 
 #### Some time ####
 
