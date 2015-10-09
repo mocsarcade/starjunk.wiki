@@ -15,13 +15,19 @@ If they print out their versions, then you've successfully installed them. But i
 
 #### Git ####
 
-You'll also need Git, which handles saving and sharing your code. It integrates with Github, so you can push you code here. https://git-scm.com
+Git is a version control system. We use it to handle saving and sharing your code. It integrates with Github, so you can push you code here. You can install it via [www.git-scm.com](https://git-scm.com).
+
+To test that you've installed everything correctly, try to access it from the terminal.
+
+    $ git --version
 
 #### Chrome ####
 
+Chrome is an awesome browser. And although our game will be playable on all the browsers, we particularly support Chrome, since we're bundling the game with the chromium executable. You can install it via [www.google.com/chrome](https://www.google.com/chrome).
+
 #### Atom? ####
 
-And if you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I was always a big fan of Notepad++ on Windows. But nowadays, I recommend Atom, which works on all systems. But again, you can use whatever you're most comfortable with.
+Atom is an awesome editor. If you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I recommend Atom. But again, you can use whatever you're most comfortable with.
 
 ## Forking ##
 
