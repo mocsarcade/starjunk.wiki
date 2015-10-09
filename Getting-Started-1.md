@@ -1,6 +1,6 @@
 The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues at all, be sure to reach out to me at ehgoodenough@gmail.com.
 
-## Installing Tools ##
+## Installing the Tools ##
 
 #### NodeJS ####
 
@@ -29,7 +29,9 @@ Chrome is an awesome browser. And although our game will be playable on all the 
 
 Atom is an awesome editor. If you don't have a plain-text editor yet, now is a good time to install one! You can use whatever you want, but I recommend Atom. But again, you can use whatever you're most comfortable with.
 
-## Forking ##
+## Downloading the Code ##
+
+#### Forking ####
 
 Click on the button in the top-right corner of this page to "fork" this repository. If you're not logged in yet, you'll be prompted for your username and password. By forking, you'll have your very own copy of the code to play with. You can edit your forked code without worrying about anyone else messing up your code.
 
@@ -37,7 +39,7 @@ Click on the button in the top-right corner of this page to "fork" this reposito
 
 My copy of the code is here at github.com/ehgoodenough/starjunk, but your copy of the code will be at github.com/insert-username-here/starjunk. How cool is that?
 
-## Downloading ##
+#### Cloning ####
 
 Finally you download the code via Git. Open your terminal, and navigate to a directory that will house your code. Git will create a directory named "starjunk" where it will download all the code.
 
@@ -45,9 +47,4 @@ Finally you download the code via Git. Open your terminal, and navigate to a dir
 
 Be sure to download your fork of the code, and not a fork that belongs to someone else. If you did that, you'll be writing your code in the wrong place! Be sure to insert your username in the URL.
 
-It shouldn't take long to download all the code. Once it is done, you can test if it worked:
-
-    $ cd starjunk
-    $ git status
-
-If you see ``nothing to commit, working directory clean``, then you're good!
+It shouldn't take long to download all the code. Once it is done, you can test if it worked, by opening ``./source/index.html`` in Chrome.
