@@ -1,3 +1,5 @@
+# Installing and Downloading #
+
 The first step is to set up your development environment by installing the tools and downloading the code. If you have any issues at all, be sure to reach out to me at ehgoodenough@gmail.com.
 
 ## Installing the Tools ##
@@ -48,3 +50,5 @@ Finally you download the code via Git. Open your terminal, and navigate to a dir
 Be sure to download your fork of the code, and not a fork that belongs to someone else. If you did that, you'll be writing your code in the wrong place! Be sure to insert your username in the URL.
 
 It shouldn't take long to download all the code. Once it is done, you can test if it worked, by opening ``./source/index.html`` in Chrome.
+
+But what is in index.html? Continue to Exploring and Editing to learn more!
