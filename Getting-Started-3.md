@@ -1,3 +1,5 @@
+# Contributing and Collaborating #
+
 ## Committing ##
 
 After you have made a change to your code, you need to commit it to Git. This is like archiving your changes, which can then be uploaded to GitHub. You should commit often!
@@ -20,7 +22,7 @@ If this is your first time using git, you may be asked to configure your local p
 
 You can learn more about git here. [insert link to git book]
 
-# Pushing #
+## Pushing ##
 
 So you've commited it to Git, but now we can push your changes from Git (locally on your machine) to Github (shared on the internet).
 
@@ -30,7 +32,7 @@ You may be prompted to provide your username and password for Github.
 
 This will push it to your fork of the code.
 
-# Pull Request #
+## Pull Request ##
 
 So you've pushed the code to your repository, but now you want to share it with everyone else, right? You want to combine your changes with everyone else's changes. You can do this by pulling the code from your repository to the "upstream" repository. (Which is this repository you're reading the wiki on!) This is where all the code is combined together!
 
