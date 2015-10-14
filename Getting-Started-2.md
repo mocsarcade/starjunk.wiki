@@ -1,3 +1,7 @@
+# Exploring and Editing #
+
+https://github.com/ehgoodenough/papercut/wiki/Getting-Started-2
+
 ## Installing dependencies ##
 
 Included in the repository is a file named ``package.json`` which has details about the project, including dependencies to download. Run the following command, and it'll look for ``package.json`` for that list of dependencies, and then download them.
