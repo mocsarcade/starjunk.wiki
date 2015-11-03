@@ -73,35 +73,9 @@ So now we have imported the renderer. Now we can use the ``Renderer`` variable a
 
     console.log(Renderer)
 
-[insert screenshot of the Renderer in devtools]
-
 If you open your console, what do you see? The renderer we just imported isn't some mystical magical black box; it's an object with variables and functions, just like everything else we'll be working with here.
 
-    // "Objects" in Javascript are just like "maps" in Java
-    // or "dictionaries" in Python, and are really nothing
-    // more than "key-to-value storage".
-    var object = {
-        name: "Andrew",
-        color: "#C00",
-    }
-
-    // Arrays are just like objects, except the values are
-    // stored by a provided key, but an ordered index.
-    var array = [
-        1, 2, 3
-    ]
-
-    // Numbers can be both discrete integers, as
-    // well as floaty decimal values.
-    var number = 3.14159
-    
-    var string = "Hello World!"
-    
-    console.log(object, array, number, string)
-
-In your console, you'll see the object we just logged, including all the different attributes!
-
-[insert screenshot of the object in devtools]
+[insert screenshot of the Renderer in devtools]
 
 If you haven't yet, go ahead and remove the ``console.log`` statements; they're useful for developing and debugging, but you don't ever want to leave too many logs in your script at once, or you might get confused what was logged from where. If you're done with a log, be sure to remove it!
 
@@ -120,12 +94,72 @@ Go ahead and try messing with different values for x and y, as well as swapping 
 
 ### Adding an image to the square ###
 
+Instead of just a color, let's import an image to use.
+
+    Renderer.render({
+        x: 20, y: 40,
+        image: require("./images/starship.png")
+    })
+
+By default, the width and height of a rendered entity is something like 32 by 32, but you can change that if you want to fit the image better.
+
+    Renderer.render({
+        x: 20, y: 40,
+        width: 40, height: 40,
+        image: require("./images/starship.png")
+    })
+
 ### Moving the image with the keyboard ###
 
-        loop console.log("hello world")
-        loop console.log(input)
-        var x = 0; loop {input x++; console.log(x);}
-        move image on screen via x
+Now let's the loop up in here!
+
+    var loop = new Loop(function() {
+        console.log("Hello World!!")
+    })
+
+If you open up your console, you'll see it spewing out "Hello World!" at sixty times a second. You can change the usual FPS, but it shouldn't be necessary.
+
+If you import the Keyboard now, we can use it in the loop.
+
+    var Keyboard = require("./systems/Keyboard")
+    
+    var loop = new Loop(function() {
+        console.log(Keyboard.isDown("W"))
+    })
+
+Now instead of printing just a string, it's printing a boolean, that changes between true or false if you are holding down the "W" key! As per the docs, you can use any string provided in ``vkey``.
+
+Now instead of just printing out the boolean state of that key, let's use it to print out that string, but conditionally.
+
+    var loop = new Loop(function() {
+        if(Keyboard.isDown("W")) {
+            console.log("Hello World!")
+        }
+    })
+
+Or maybe not a string, but increase a variable between each iteration that the key is held down.
+
+    var x = 0
+
+    var loop = new Loop(function() {
+        if(Keyboard.isDown("W")) {
+            x += 1
+            console.log(x)
+        }
+    })
+
+And now what if we used that variable to render the thing on the screen?
+
+    var x = 0
+
+    var loop = new Loop(function() {
+        if(Keyboard.isDown("W")) {
+            x += 1
+        }
+        Renderer.render({x: x, y: 40})
+    })
+
+Whoa! We're moving a square on the screen! Now we can make a game. :]
 
 ### Adding more squares as enemies ###
 
