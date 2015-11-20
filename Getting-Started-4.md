@@ -23,21 +23,7 @@ So what do we have here? A bunch of boring boilerplate, that's what. Not much to
 
 Most of the code should be commented with explanations and examples, so be sure to open them up.
 
-#### Loop ####
-
-Although javascript supports all the loops that you're accustomed to, like ``for`` and ``while`` and more, it won't do us much good, since those loops don't "sleep" between each iteration. And if we don't sleep a bit, then the players won't have time to respond to our output and provide more input!
-
-#### Keyboard ####
-
-At any time during the loop, we want to be able to "poll" the state of the keyboard, so we know what keys the players are hitting! You can use this utility, which tracks when keys are pushed and released.
-
-#### Renderer ####
-
-This is what it's all about! Putting cool stuff on the screen for the players to see! And there is nothing better than HTML and CSS and JS for putting stuff on the screen. We use this to draw things to the screen.
-
-#### Images ####
-
-In the "./images" directory, we have a bunch of images of starships of all kinds and colors and shapes and sizes. We also have some backgrounds as well. We'll be importing these for our game.
+[insert more comments about code and stuff]
 
 ## Write some code ##
 
