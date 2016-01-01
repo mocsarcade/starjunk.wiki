@@ -1,6 +1,6 @@
 Javascript is easy to learn. Yeah, it might be a bit ugly, but it isn't difficult.
 
-Here are 10 things you need to learn to begin writing in Javascript. This assumes you already have an understanding of software engineering in some other programming language, such as Java (or something java-like). Just remember that ["Java is to Javascript as car is to carpet"](https://twitter.com/rachelappel/status/304282340170031104); they can be very very different.
+Here are 10 things you need to learn to begin writing in Javascript. This assumes you already have an understanding of software engineering in some other programming language, such as Java (or something java-like). Just remember that "[Java is to Javascript as car is to carpet](https://twitter.com/rachelappel/status/304282340170031104)"; they can be very very different.
 
 You can follow along by testing each of these commands in your browser, which is equipped with a javascript console. If you're using Chrome, you can open the console by hitting ``CTRL`` + ``SHIFT`` + ``J`` on Windows, or ``CMD`` + ``OPTION`` + ``J`` on Mac OS X.
 
