@@ -23,6 +23,10 @@ Don't end your code with semicolons.
 
 Except for maybe for loops or switch cases.
 
+#### Quotes ####
+
+Use double quotes instead of single quotes.
+
 #### Whitespace ####
 
 Put space around your code.
