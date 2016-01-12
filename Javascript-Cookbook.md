@@ -1,4 +1,4 @@
-This page is a handful of useful "recipes" for developing a game in javascript.
+This page is a handful of useful "recipes" for coding in javascript.
 
 ### How to import a script ###
 
