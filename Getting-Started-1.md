@@ -39,7 +39,7 @@ Click on the button in the top-right corner of this page to "fork" this reposito
 
 ![How to fork a repository](http://imgur.com/jjk64oi.png)
 
-My copy of the code is here at github.com/ehgoodenough/starjunk, but your copy of the code will be at github.com/insert-username-here/starjunk. How cool is that?
+The original copy of the code is at http://github.com/ehgoodenough/starjunk, but your copy of the code will be at http://github.com/insert-your-username-here/starjunk. Cool, huh?
 
 #### Cloning ####
 
