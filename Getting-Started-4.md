@@ -11,7 +11,7 @@ The game isn't that complex, but it'll require us to make a starship that the pl
 The first step is to begin by getting the code, and then before you change the code, make your own copy of the code. And this is different from forking, which is on a remote level; this is on a local-level, or branching.
 
     git checkout getting-started
-    git checkout -b getting-started/your-name-here
+    git checkout -b getting-started/insert-your-username-here
 
 Who knows how many changes have been made to the "master" branch since this wikipage was written! But we can be certain that those changes have not changed the "getting-started" branch.
 
@@ -174,27 +174,13 @@ stage.addChild(invader)
 
 You're done!
 
-## Sharing your code ##
+## Sharing your game ##
 
-        git commit -m "## your-message"
-        git push origin your-new-branch
-        node build --deploy
-        copy into slack
-        differences between space invaders and starjunk
-                player can move also vertically (not just horizontally)
-                never all on the screen at once; spawned
-                lots of different enemy types
-                lots of powerups from salvaging
-                more explosions when things die
-                going rightwards, not upwards? prob not
-                        jamestown perspective, going upwards
-                        http://store.steampowered.com/app/94200
-        actual project should include
-                add and remove utility for window.game
+After coding your game, be sure to share it with everyone!
 
-What next?
-javascript catch up
-how to pull requests and stuff
-coding style conventions
-cookbook
-docs for renderer, input, loop
+    $ git commit -am "Coded all of Space Invaders"
+    $ git push origin getting-started
+
+    $ ./deploy.sh
+
+Copy the link for your game into [Slack](https://mocsarcade.slack.com/messages/starjunk).
