@@ -184,3 +184,7 @@ After coding your game, be sure to share it with everyone!
     $ ./deploy.sh
 
 Copy the link for your game into [Slack](https://mocsarcade.slack.com/messages/starjunk).
+
+## Almost Done ##
+
+https://github.com/mocsarcade/starjunk/wiki/Getting-Started-5
