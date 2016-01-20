@@ -287,3 +287,4 @@ var isDebug = getURLQuery("debug")
   - How to handle collision precheck/postcheck
 - Game Utility
   - How to poll a gamepad
+  - How to render a placeholder image
