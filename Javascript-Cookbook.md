@@ -22,6 +22,13 @@ var Pixi = require("pixi.js")
 
 Notice how importing modules that were downloaded from NPM don't have a relative path? Be sure to leave out the "./" when importing an NPM module.
 
+### How to make a script that can be imported ###
+
+```js
+var Message = "Hello World"
+module.exports = Message
+```
+
 ## Media ##
 
 ### How to import an image ###
@@ -33,13 +40,6 @@ var image = require("./image.png")
 ```
 
 We support pngs, jpgs, gifs, and svgs. The variable now holds a base 64 encoded "data uri" representation of the image.
-
-### How to make a script that can be imported ###
-
-```js
-var Message = "Hello World"
-module.exports = Message
-```
 
 ### How to play a sound ###
 
@@ -53,7 +53,6 @@ sound.play()
 
 ```js
 var music = new Audio(require("./music.mp3"))
-music.volume = 0.75
 music.loop = true
 music.play()
 ```
@@ -154,7 +153,42 @@ var sprite = new CoolSprite()
 ```js
 ```
 
-### Game Logic ###
+## Firebase ##
+
+### How to save data to our database ###
+
+```js
+var Firebase = require("firebase")
+
+var firebase = new Firebase("http://mocsarcade.firebaseio.com/starjunk")
+firebase.push(data)
+```
+
+### How to retrieve data from our database ###
+
+```js
+var Firebase = require("firebase")
+
+var firebase = new Firebase("http://mocsarcade.firebaseio.com/starjunk")
+firebase.on("value", function(value) {
+    value = value.val()
+    console.log(value)
+})
+```
+
+### How to retrieve sorted data from our database ###
+
+```js
+var Firebase = require("firebase")
+
+var firebase = new Firebase("http://mocsarcade.firebaseio.com/starjunk")
+this.firebase.orderByChild("score").limitToLast(5).on("value", function(value) {
+    value = value.val()
+    console.log(value)
+})
+```
+
+## Game Logic ##
 
 ### How to get distance between two sprites ###
 
@@ -174,52 +208,82 @@ var y = b.position.y - a.position.y
 var angle = Math.atan2(y, x) * 180 / Math.PI // in degrees
 ```
 
-### How to get circular collision between two sprites ###
+## Loop ##
 
-```js
-```
-
-### How to get rectangular collision between two sprites ###
-
-```js
-```
-
-### ###
-
-```js
-```
-
-### ###
-
-```js
-```
-
-### ###
-
-```js
-```
-
-## Game Utility ##
+[Afloop](https://github.com/ehgoodenough/afloop)
 
 ### How to run a loop ###
 
-Using [Afloop](https://github.com/ehgoodenough/afloop), this function will be run once every frame, and is passed the delta between each frame, given in seconds.
-
 ```js
+var Afloop = require("afloop")
+
 var loop = new Afloop(function(delta) {
     console.log(delta)
 })
 ```
 
-### How to get a URL Query ###
+## Input ##
+
+[Keyb](https://github.com/ehgoodenough/keyb)
+
+### How to poll the keyboard ###
 
 ```js
-var getURLQuery = function(name) {
+var Keyb = require("keyb")
+
+var isDown = Keyb.isDown("<down>")
+```
+
+### How to poll the keyboard for multiple keys ###
+
+```js
+var Keyb = require("keyb")
+
+var isDown = Keyb.isDown("<down>") || Keyb.isDown("<S>")
+```
+
+## Randomness ##
+
+### How to get a random number between 0 and 1 ###
+
+```js
+var number = Math.random()
+```
+
+### How to get a random number between 0 and x ###
+
+```js
+var number = Math.floor(Math.random() * x)
+```
+
+### How to get a random number between a and b ###
+
+```js
+var number = Math.floor(Math.random() * Math.max(a, b)) + Math.min(a, b)
+```
+
+## Utility ##
+
+### How to get a query from the URL ###
+
+```js
+function getURLQuery(name) {
     name = name.replace(/[\[]/, "\\[").replace(/[\]]/, "\\]")
-    var regex = new RegExp("[\\?&]" + name + "=([^&#]*)")
-    var results = regex.exec(location.search)
+    var results = new RegExp("[\\?&]" + name + "=([^&#]*)").exec(location.search)
     return results === null ? "" : decodeURIComponent(results[1].replace(/\+/g, " "))
 }
 
-
+// If your URL is http://127.0.0.1:1701, this will return "null".
+// If your URL is http://127.0.0.1:1701?debug=true, this will return "true".
+var isDebug = getURLQuery("debug")
 ```
+
+## Unwritten Recipes ##
+
+- Game Logic
+  - How to get circular collision between two sprites
+  - How to get rectangular collision between two sprites
+  - How to handle movement, velocity, acceleration
+  - How to handle collision precheck/postcheck
+- Game Utility
+  - How to poll a gamepad
