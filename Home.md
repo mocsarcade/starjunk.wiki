@@ -7,5 +7,6 @@ If you are a part of this project, then you have a responsibility! If you see an
 Getting Started
 
 - Code
-  - [Cookbook](Code-Cookbook)
-  - Styleguide
+  - [Cookbook](Code-Cookbook): Some "recipes" for coding a game.
+  - [Styleguide](Code-Styleguide): Our rules for how to write your code.
+  - [Crashcourse](Code-Crashcourse): Some tips for programming in javascript.
