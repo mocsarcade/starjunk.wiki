@@ -1,4 +1,4 @@
-# Recommended to Play #
+Feel free to add any other games you think are relevant to the design. :)
 
 ### Super Crate Box: www.supercratebox.com ###
 
