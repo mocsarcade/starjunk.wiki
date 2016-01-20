@@ -1,6 +1,6 @@
-# The Javascript Cookbook #
+# The Code Cookbook #
 
-This page is a handful of useful "recipes" for coding in javascript.
+This lists a handful of "recipes" for coding your game.
 
 ## Scripts ##
 
