@@ -4,7 +4,7 @@ So now that you have everything you need to make a game, let's make a game! You'
 
 The game isn't that complex, but it'll require us to make a starship that the player can control with the keyboard that we'll call the "defender," who must shoot bullets or "projectiles" at the aliens (or "invaders") that are descending upon earth.
 
-[insert screenshot with arrows pointing to invaders, defenders, and projectiles]
+[Space Invaders](http://i.imgur.com/738I9Rt.gifv)
 
 ## Checkout the code ##
 
