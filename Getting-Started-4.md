@@ -4,7 +4,7 @@ So now that you have everything you need to make a game, let's make a game! You'
 
 The game isn't that complex, but it'll require us to make a starship that the player can control with the keyboard that we'll call the "defender," who must shoot bullets or "projectiles" at the aliens (or "invaders") that are descending upon earth.
 
-![Space Invaders](http://i.imgur.com/738I9Rt.gifv)
+![Space Invaders](http://i.imgur.com/738I9Rt.gif)
 
 ## Checkout the code ##
 
@@ -134,18 +134,61 @@ var invaderImage = Pixi.Texture.fromImage(require("./images/invader1.png"))
 var invader = new Pixi.Sprite(invaderImage)
 stage.addChild(invader)
 
-### Moving the invaders ###
-
-        move enemy left and right each tick
-
 ### Refactoring into classes ###
 
-        but what if we want more enemies?
-        move enemies to class
-        instantiate two copies of the class with constructor
-                enemy1 and enemy2
-        generate many enemies into an array
-        might as well move player to a class as well
+but what if we want more enemies?
+move enemies to class
+instantiate two copies of the class with constructor (enemy1 and enemy2)
+generate many enemies into an array
+might as well move player to a class as well
+
+```js
+var invaderImage = Pixi.Texture.fromImage(require("./images/invader1.png"))
+
+class Invader extends Pixi.Sprite {
+    constructor(x) {
+        super(invaderImage)
+        this.position.x = x
+        this.anchor.x = 0.5
+    }
+    update(delta) {
+        this.position.y += Math.random() * 10 * delta
+    }
+}
+
+for(var x = 0; x < WIDTH; x += 20) {
+    game.addChild(new Invader(x))
+}
+
+var loop = new Afloop(function(delta) {
+    game.children.forEach(function(child) {
+        child.update(delta)
+    })
+    renderer.render(game)
+})
+```
+
+```js
+class Defender extends Pixi.Sprite {
+    constructor() {
+        super(defenderImage)
+        this.position.x = WIDTH / 2
+        this.position.y = HEIGHT - 2
+        this.anchor.x = 0.5
+        this.anchor.y = 1
+        this.speed = 20
+    }
+    update(delta) {
+        if(Keyb.isDown("D") || Keyb.isDown("<right>")) {
+            this.position.x += this.speed * delta
+        } else if(Keyb.isDown("A") || Keyb.isDown("<left>")) {
+            this.position.x -= this.speed * delta
+        }
+    }
+}
+
+game.addChild(new Defender())
+```
 
 ### Shooting projectiles at invaders ###
 
@@ -161,14 +204,71 @@ stage.addChild(invader)
                 cap amount of projectiles at any given time?
                 add a delay instead?
 
+```js
+class Projectile extends Pixi.Sprite {
+    constructor(x) {
+        super(projectileImage)
+        this.position.x = x
+        this.position.y = HEIGHT - 10
+        this.anchor.x = 0.5
+        this.anchor.y = 0
+        this.speed = 40
+    }
+    update(delta) {
+        this.position.y -= this.speed * delta
+        if(this.position.y < -this.height) {
+            game.removeChild(this)
+        }
+    }
+}
+```
+
+```js
+        if(Keyb.isJustDown("<space>")) {
+            game.addChild(new Projectile(this.position.x))
+        }
+```
+
+```js
+        game.children.forEach((child) => {
+            if(child instanceof Invader) {
+                if(Math.abs(child.position.y - this.position.y) < this.height
+                && Math.abs(child.position.x - this.position.x) < child.width * 0.5) {
+                    game.removeChild(child)
+                    game.removeChild(this)
+                }
+            }
+        })
+```
 ### Make it play like a game ###
 
-        implement enemy behaviors
-                move not just left and right, but also down
-                constructor should be able to supply how far to strafe
-                constructor takes object, not individual parameters
-                when reach certain point down, trigger game over
-                move faster depending on number of enemies alive
+win/lose, alerts
+
+```js
+                    if(game.children.length == 1) {
+                        if(!game.hasSeenBoss) {
+                            game.hasSeenBoss = true
+                            game.addChild(new BossInvader())
+                        }
+                    }
+
+                    if(child instanceof BossInvader) {
+                        window.alert("You've won!!")
+                    }
+
+class BossInvader extends Invader {
+    constructor(x) {
+        super(WIDTH / 2)
+        this.scale.x *= 4
+        this.scale.y *= 4
+    }
+}
+
+        if(this.position.y > HEIGHT - 7) {
+            window.alert("Game Over!!")
+            window.location = window.location
+        }
+```
 
 ### Ta-daa! ###
 
