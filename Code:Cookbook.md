@@ -285,6 +285,8 @@ var isDebug = getURLQuery("debug")
   - How to get rectangular collision between two sprites
   - How to handle movement, velocity, acceleration
   - How to handle collision precheck/postcheck
+  - How to index entities within the scene.
+  - How get and use vectors, for all sorts of operations.
 - Game Utility
   - How to poll a gamepad
   - How to render a placeholder image
