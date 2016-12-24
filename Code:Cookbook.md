@@ -281,12 +281,23 @@ var isDebug = getURLQuery("debug")
 ## Unwritten Recipes ##
 
 - Game Logic
-  - How to get circular collision between two sprites
-  - How to get rectangular collision between two sprites
-  - How to handle movement, velocity, acceleration
-  - How to handle collision precheck/postcheck
+  - How to get circular collision between two sprites/colliders.
+  - How to get rectangular collision between two sprites/colliders.
+  - How to handle movement, velocity, acceleration.
+  - How to handle collision precheck/postcheck.
   - How to index entities within the scene.
   - How get and use vectors, for all sorts of operations.
-- Game Utility
-  - How to poll a gamepad
-  - How to render a placeholder image
+  - Get random element from array. Shuffle array
+  - How to debug.
+  - How to do device specific stuff, building for other platforms.
+  - How to tween/ease.
+  - How to do audio.
+  - How to poll a gamepad.
+  - How to render a placeholder image.
+  - How to do networked code.
+  - How to do explosions, and other particle effects.
+  - How to do tilemaps.
+  - How to make scenes of objects, and have objects communicate.
+  - How to do animation.
+  - How to do UI, text, web fonts or bitmap fonts, etc.
+  - How to do cameras.
